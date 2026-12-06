@@ -1,27 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the following preprint:"
-title: "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit"
-version: 1.0.0
-date-released: 2026-12-03
-doi: "10.5281/zenodo.24807938"
-url: "https://github.com"
-license: CC-BY-4.0
+message: "If you use or cite this survey, please cite it as below."
+title: "The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme (v1.0)"
 authors:
   - family-names: "Pankratov"
     given-names: "Anatoly"
+    orcid: "https://orcid.org"
     affiliation: "Independent Researcher, Moscow, Russia"
-preferred-citation:
-  type: generic
-  title: "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit"
-  authors:
-    - family-names: "Pankratov"
-      given-names: "Anatoly"
-  year: 2026
-  month: 12
-  date-released: 2026-12-03
-  version: "v1.0.0"
-  publisher:
-    name: "Zenodo"
-  doi: "10.5281/zenodo.24807938"
-  url: "https://doi.org"
-  notes: "Preprint"
+date-released: 2026-12-06
+version: "1.0.0"
+license: "CC-BY-4.0"
+repository-code: "https://github.com"
