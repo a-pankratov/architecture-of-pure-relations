@@ -1,0 +1,22 @@
+{
+  "title": "The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme (v1.0)",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "Systematic and periodically updated living survey (v1.0) of the Carrier-Free Onto-Information (OI) research programme.",
+  "creators": [
+    {
+      "name": "Pankratov, Anatoly",
+      "affiliation": "Independent Researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "keywords": [
+    "carrier-free onto-information",
+    "ontic structural realism",
+    "sheaf theory",
+    "Cech cohomology",
+    "Minimum Description Length"
+  ],
+  "license": "CC-BY-4.0",
+  "language": "eng"
+}
