@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{csquotes}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage[colorlinks=true,linkcolor=blue!70!black,citecolor=blue!70!black,urlcolor=blue!70!black]{hyperref}
+\usepackage{orcidlink}
+\usepackage{ragged2e}
+
+% Safe column types for tabularx
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
+
+% Title & Author Metadata
+\title{\textbf{The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme (v1.0)}}
+
+\author{
+  Anatoly Pankratov\,\orcidlink{0009-0001-2072-1599}\thanks{Independent Researcher, Moscow, Russia. Email: \texttt{xapankratov@gmail.com}. Foundational Manifesto: \href{https://doi.org}{DOI: 10.5281/zenodo.24793964}.}
+}
+
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This document provides a systematic, periodically updated overview (\emph{living survey}, version 1.0) of the research programme on \emph{Carrier-Free Onto-Information (OI)}. Organized within a modular \emph{Hub-and-Spoke} architecture anchored in the foundational ontological manifesto~\cite{Pankratov2026a}, this survey synthesizes the formal apparatus of sheaf theory, \v{C}ech cohomology, fibered \'{e}tale spaces, and the Minimum Description Length (MDL) principle. We show how a unified variational--topological mechanism---minimizing the onto-action functional $\mathcal{S}_{\mathrm{AF}}$ subject to vanishing first \v{C}ech cohomology $\check{H}^1(\mathcal{U}, \mathcal{A}) = 0$---governs non-forceful (topological) causation and structural stability across quantum mechanics, neurocognitive interfaces, and institutional macrosociology. As new studies in the programme are released, this survey will be updated under a single persistent Concept DOI.
+
+\vspace{0.5em}
+\noindent\textbf{Keywords:} carrier-free onto-information; ontic structural realism; sheaf theory; \v{C}ech cohomology; Minimum Description Length (MDL); non-forceful causation; programme survey
+\end{abstract}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Introduction and Research Programme Architecture}
+
+Contemporary fundamental science faces a persistent conceptual divide between local force-based models of material carriers and the non-local, contextual nature of reality observed in quantum foundations, consciousness studies, and complex institutional dynamics. The \emph{Carrier-Free Onto-Information (OI)} research programme resolves this tension by dispensing with the classical metaphysical notion of \emph{substance-as-substrate} (a hidden material bearer of properties) in favor of the ontological primacy of objective, energy-free relational structures~\cite{Pankratov2026a}.
+
+Because the formalization of OI spans diverse domains---from quantum measurement and brain thermodynamics to social ontology---the programme is structured around a modular \emph{Hub-and-Spoke} architecture:
+\begin{enumerate}
+\item \textbf{Foundational Core (Hub):} The primary ontological manifesto~\cite{Pankratov2026a}, establishing the axiomatic primitives, the two-tier regulatory architecture of reality, and the local manifestation cycle.
+\item \textbf{Domain Branches (Spokes):} Specialized studies developing rigorous mathematical formalisms (sheaf theory, \v{C}ech cohomology, \'{e}tale spaces, gauge connections, and algorithmic complexity) for specific classes of physical, cognitive, and social systems.
+\item \textbf{Living Survey (This Document):} A unified methodological and formal synthesis designed to consolidate core results across the programme and serve as a canonical reference point for subsequent works.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Ontological and Axiomatic Core (Hub)}
+
+At the heart of OI theory lies the postulate that information is not a secondary epiphenomenon (\enquote{epistemic shadow}) of matter and energy~\cite{Pankratov2026a}. Rather, persistent physical bodies, phenomenal states, and social institutions constitute emergent relational configurations continuously sustained within a timeless variational cycle:
+
+\begin{itemize}
+\item \textbf{Onto-Monad (OM):} An objective, indivisible quantum of information defined as a primitive relational invariant devoid of intrinsic mass or spatial extension.
+\item \textbf{Logic Framework (LF):} The supreme timeless and non-spatial regulative tier---an alethic meta-topology (universal topos) establishing the absolute boundaries of logical consistency. Within the LF, consistent clusters of Onto-Monads exist as \emph{Free Onto-Complexes (FOCs)} possessing infinitely many degrees of freedom and satisfying Leibniz's Principle of the Identity of Indiscernibles (PII).
+\item \textbf{Action Framework (AF):} The pre-physical iterative engine of reality operating as a total variational operator of extremal optimization, generalizing the Principle of Least Action (PLA) through the minimization of algorithmic Kolmogorov complexity $K(s)$.
+\item \textbf{Chain of Local Manifestation:} The transition of a non-spatial FOC into the empirical \emph{physical chronotope} proceeds through a four-stage sequence:
+\begin{equation}
+\mathrm{FOC} \;\xrightarrow{\;\mathrm{CTI}\;}\; \mathrm{SIR} \;\xrightarrow{\;\mathrm{AF}\;}\; \mathrm{SOI},
+\end{equation}
+where a local boundary condition in the AF field matrix forms a \emph{Contextual Topological Invariant (CTI)} (an open domain $U_i$); isomorphic code alignment (sheafification) establishes \emph{Synchronous Informational Resonance (SIR)}; and forced \emph{invariant phase compaction} under the AF operator realizes \emph{Synchronous Onto-Initiation (SOI)}, fixing local physical parameters (mass, energy, momentum, coordinates).
+\item \textbf{Emergent Onto-Complex (EOC):} A stable macroscopic entity maintained as a coherent global sheaf section through high-frequency iterative SOI updates.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Variational--Topological Synthesis: The Functional \texorpdfstring{$\mathcal{S}_{\mathrm{AF}}$}{SAF} and \v{C}ech Cohomology}
+
+The mathematical formalization of structural selection within the Action Framework rests on synthesizing sheaf cohomology and algorithmic information theory (the Minimum Description Length principle, MDL)~\cite{Pankratov2026f}. Let $X$ be a space of base nodes or observable contexts equipped with an open cover $\mathcal{U} = \{U_i\}_{i \in I}$ (a CTI atlas), and let $\mathcal{F}$ be a configuration sheaf of non-empty local torsors over an abelian gauge sheaf $\mathcal{A}$.
+
+For an arbitrary family of local sections $\{s_i \in \mathcal{F}(U_i)\}_{i \in I}$, the onto-action functional is defined as
+\begin{equation}
+\mathcal{S}_{\mathrm{AF}}[\{s_i\}, \mathcal{U}] = L_{\mathrm{MDL}}^{\mathrm{eff}}\big(\{s_i\}, \mathcal{U}\big) + \lambda \sum_{i < j} \mathcal{D}\big(\rho_{ij}(s_i), \rho_{ji}(s_j)\big),
+\label{eq:survey_saf}
+\end{equation}
+where $L_{\mathrm{MDL}}^{\mathrm{eff}}$ is the effective joint description length in bits (a computable statistical approximation to Kolmogorov complexity), $\mathcal{D}$ is a gauge-invariant informational divergence metric on overlaps $U_{ij} = U_i \cap U_j$, and $\lambda > 0$ is the topological rigidity constant.
+
+On each non-empty overlap $U_{ij}$, the mismatch between restriction maps $\rho_{ji}(s_j) = g_{ij} \cdot \rho_{ij}(s_i)$ uniquely defines a transition element $g_{ij} \in \mathcal{A}(U_{ij})$. The family $g = \{g_{ij}\}$ forms a \v{C}ech $1$-cochain $g \in \check{C}^1(\mathcal{U}, \mathcal{A})$, determining a canonical cohomology obstruction class $[g] \in \check{H}^1(\mathcal{U}, \mathcal{A})$. The central \textbf{Topological Decay Theorem}~\cite{Pankratov2026f} establishes two fundamental dynamical regimes:
+\begin{enumerate}
+\item \textbf{Stability of Global Assembly ($[g] = 0$):} A global Emergent Onto-Complex $S \in \mathcal{F}(X)$ exists and forms a stationary state of $\mathcal{S}_{\mathrm{AF}}$ if and only if the first \v{C}ech cohomology group vanishes. The penalty term disappears, and description length compresses subadditively ($L_{\mathrm{MDL}}(S) < \sum_{i \in I} L_{\mathrm{MDL}}(s_i)$), providing the carrier-free informational analogue of binding energy.
+\item \textbf{Non-Forceful Phase Decay ($[g] \neq 0$):} When topological contradictions (contextuality) arise, no global section exists ($\mathcal{F}(X) = \emptyset$). Once the mismatch penalty exceeds the subadditive compression loss threshold $\mathcal{E}_{\mathrm{crit}}$, variational minimization of $\mathcal{S}_{\mathrm{AF}}$ induces a \emph{non-forceful cover refinement} $\mathcal{U} \to \mathcal{U}' = \{V_\alpha\}$ into maximal connected subcomplexes with $[g]\vert_{V_\alpha} = 0$.
+\end{enumerate}
+
+Thus, without expending mechanical work and while strictly preserving covariant energy-momentum conservation ($\nabla_\mu T^{\mu\nu} = 0$), the system reorganizes from a unified macro-object into a tree-like sequence of locally consistent SOI events.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Domain Branches of the Research Programme (Spokes)}
+
+The unified sheaf-theoretic and variational--topological apparatus of Carrier-Free Onto-Information resolves long-standing conceptual paradoxes across four interconnected domains.
+
+\subsection{Foundations of Quantum Mechanics and the Measurement Problem}
+
+In~\cite{Pankratov2026d}, the crisis of quantum interpretations is shown to stem from attributing properties of classical \emph{substance-as-substrate} to elementary systems prior to measurement. Within the OI formalism, quantum superposition represents not a spatial smearing of a material particle, but a presheaf $\mathcal{P}$ (a Free Onto-Complex in the Logic Framework) prior to sheafification:
+\begin{itemize}
+\item \textbf{Quantum contextuality (Kochen--Specker theorem):} The impossibility of assigning non-contextual definite values to observables before measurement is mathematically equivalent to non-vanishing first \v{C}ech cohomology ($\check{H}^1(\mathcal{U}, \mathcal{A}) \neq 0$) over the cover of incompatible experimental contexts.
+\item \textbf{Wave-function collapse as SOI:} Measurement is not a mysterious physical process violating unitary evolution; rather, it is an operation of Synchronous Onto-Initiation (SOI), wherein the presheaf $\mathcal{P}$ is transformed into a sheaf $\mathcal{F}$ under local CTI boundary conditions and AF variational selection, fixing a specific \emph{germ} (eigenvalue) at the measurement point $x$.
+\item \textbf{Quantum non-locality and entanglement:} Bell correlations are accounted for without superluminal signaling in the physical chronotope, because in the non-metric space of the Logic Framework an entangled pair corresponds to a single indivisible FOC.
+\end{itemize}
+
+\subsection{Philosophy of Mind, Qualia, and Bypassing Landauer's Limit}
+
+In~\cite{Pankratov2026b}, algorithmic complexity and information thermodynamics are applied to the hard problem of consciousness. An open biological cognitive system (the human brain) operates within a strict metabolic ceiling ($\approx 20\text{ W}$), whereas direct bit-by-bit sensory processing on a material carrier would inevitably hit \emph{Landauer's thermodynamic limit} ($W = k_{\mathrm{B}} T \ln 2$ per erased bit):
+\begin{itemize}
+\item \textbf{Noetic macrocode (Qualia):} Subjective phenomenal experience is conceptualized neither as an epiphenomenon nor as a separate substance, but as the output of extreme algorithmic data compression executed by a high-level Emergent Onto-Complex.
+\item \textbf{Semantic archiving:} Qualia serve as an evolutionarily optimized macrocode that folds vast combinatorial arrays of neurophysiological microstates into compact phenomenal gestalts, enabling real-time decision-making at minimal heat dissipation.
+\end{itemize}
+
+\subsection{Topological Architecture of Non-Forceful Mental Causation}
+
+The problem of downward mental causation---how non-material intentional states can guide physical behavior without violating energy-momentum conservation ($\nabla_\mu T^{\mu\nu} = 0$)---is resolved in~\cite{Pankratov2026e} via the geometry of fibered spaces:
+\begin{itemize}
+\item \textbf{\'{E}tale space ($E_{\mathrm{LF}} \to X_{\mathrm{AF}}$):} The Logic Framework is geometrically explicated as the disjoint union of all stalks $\mathcal{F}_x$ (the \'{e}tale space $E_{\mathrm{LF}}$), fibered over the base spacetime of the Action Framework $X_{\mathrm{AF}}$.
+\item \textbf{Gauge selector:} A volitional act injects no extra mechanical energy into synapses and respects the causal closure of the physical domain. Instead, consciousness acts as a \emph{gauge selector}, executing a vertical gauge transformation ($g \in G_{\mathrm{LF}}$) within the stalk over $x$ that reconfigures the atlas of CTI boundary conditions ($\mathcal{U} \mapsto \tilde{\mathcal{U}}$).
+\item \textbf{Non-forceful (topological) causation:} Reconfiguring the cover topology shifts the global minimum of $\mathcal{S}_{\mathrm{AF}}$ from one dynamical trajectory to another. Because all competing neurophysiological trajectories equally satisfy $\nabla_\mu T^{\mu\nu} = 0$, trajectory selection proceeds strictly without force, analogous to the Aharonov--Bohm effect and the delayed-choice quantum eraser.
+\end{itemize}
+
+\subsection{Sheaf Macrosociology and Institutional Stability}
+
+In~\cite{Pankratov2026c}, OI theory is extended to social ontology, establishing the foundations of \emph{sheaf macrosociology}:
+\begin{itemize}
+\item \textbf{High-Level Emergent Onto-Complex (HL-EOC):} Legal codes, monetary standards, state apparatuses, and scientific paradigms are modeled as stable global sections $s_{\mathrm{soc}} \in \mathcal{F}(X_{\mathrm{soc}})$ of a relational sheaf over the space of social contexts.
+\item \textbf{Overcoming cognitive-entropic collapse:} In a distributed society of $N$ agents, direct coordination of pairwise interactions requires $\mathcal{O}(N^2)$ computational and transaction resources, leading to \emph{cognitive-entropic collapse}. A legitimate institution operates as a \emph{collective algorithmic macrocode} that compresses the quadratic interaction matrix into low-dimensional normative invariants.
+\item \textbf{Systemic crises as cohomological collapse:} Institutional legitimacy is equivalent to $\check{H}^1(\mathcal{U}_{\mathrm{soc}}, \mathcal{A}) = 0$. The accumulation of contradictions among formal statutes, informal practices, and economic incentives generates a non-trivial \v{C}ech $1$-cocycle ($[g] \neq 0$). Once the critical threshold $\mathcal{E}_{\mathrm{crit}}$ is breached, an abrupt cohomological collapse ensues (hyperinflation, dual power, breakdown of trust): the unified HL-EOC non-forcefully fractures into isolated local trust clusters $V_\alpha$.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Programme Summary Map and Development Roadmap}
+
+Table~\ref{tab:programme_map} synthesizes the current architecture of the research programme as of version~1.0 of this survey.
+
+\begin{table}[H]
+\centering
+\caption{Structural map of the Carrier-Free Onto-Information (OI) research programme, v1.0.}
+\label{tab:programme_map}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{2.6cm}LLL@{}}
+\toprule
+\textrm{\textbf{Node / Branch}} & \textbf{Key Reference} & \textbf{Mathematical and Conceptual Apparatus} & \textbf{Core Result} \\
+\midrule
+Foundational Core (Hub) & Pankratov (2026a)~\cite{Pankratov2026a} & Axiomatics of OM, LF, AF; $\mathrm{FOC} \to \mathrm{SIR} \to \mathrm{SOI}$ cycle; critique of substance-as-substrate & Ontological primacy of objective relational structures \\
+Variational--Topological Core & Pankratov (2026f)~\cite{Pankratov2026f} & Functional $\mathcal{S}_{\mathrm{AF}}$, $\mathcal{A}$-torsor sheaves, \v{C}ech cohomology $\check{H}^1$, MDL principle & Non-forceful phase decay theorem for EOCs at $[g] \neq 0$ and $\mathcal{E}_{\mathrm{crit}}$ \\
+Quantum Foundations (Spoke 1) & Pankratov (2026d)~\cite{Pankratov2026d} & Presheaves $\mathcal{P}$, sheafification, stalks $\mathcal{F}_x$, Kochen--Specker contextuality & Wave-function collapse as invariant phase compaction (SOI) \\
+Philosophy of Mind (Spoke 2) & Pankratov (2026b)~\cite{Pankratov2026b} & Kolmogorov complexity $K(s)$, Landauer's limit, noetic macrocode & Qualia as algorithmic compression within the $\approx 20\text{ W}$ ceiling \\
+Mental Causation (Spoke 3) & Pankratov (2026e)~\cite{Pankratov2026e} & \'{E}tale space $E_{\mathrm{LF}} \to X_{\mathrm{AF}}$, vertical gauge transformations & Non-forceful downward causation preserving $\nabla_\mu T^{\mu\nu} = 0$ \\
+Macrosociology (Spoke 4) & Pankratov (2026c)~\cite{Pankratov2026c} & Sheaf gluing $s_{\mathrm{soc}} \in \mathcal{F}(X_{\mathrm{soc}})$, $\mathcal{O}(N^2)$ compression, \v{C}ech cohomology & HL-EOCs as macrocodes and institutional cohomological collapse \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Future Directions (Roadmap v2.0)}
+
+Subsequent versions of this living survey will incorporate new branches of the programme currently under development:
+\begin{enumerate}
+\item \textbf{Emergent Geometry and Gravitation:} Deriving the metric structure of the physical chronotope and gravitational field equations from informational curvature and entropic gradients in the Action Framework matrix.
+\item \textbf{Evolutionary Biology and Morphogenesis:} Modeling biological organisms as multi-level Emergent Onto-Complexes governed by epigenetic and morphogenetic CTI atlases.
+\item \textbf{Algorithmic Early-Warning Diagnostics:} Developing computational methods to detect approaching cohomological collapse ($\check{H}^1 \to \text{non-trivial}$) on empirical graphs of financial markets, legal systems, and neural networks.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Declarations}
+
+\begin{description}
+\item[Author Contributions:] Conceptualization, methodology, formal analysis, and writing---original draft preparation, A.P. The author has read and agreed to the published version of the manuscript.
+\item[Funding:] This research received no external funding.
+\item[Data Availability:] The LaTeX source files and updated versions of this survey are maintained on GitHub at \url{https://github.com} and archived on Zenodo (Author ORCID: \href{https://orcid.org}{0009-0001-2072-1599}).
+\item[Conflicts of Interest:] The author declares no conflict of interest.
+\end{description}
+\begin{thebibliography}{99}
+
+\bibitem{Pankratov2026a}
+Pankratov, A. \emph{Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation}; Zenodo, 2026; \href{https://doi.org/10.5281/zenodo.24793964}{DOI: 10.5281/zenodo.24793964}.
+
+\bibitem{Pankratov2026b}
+Pankratov, A. \emph{The Phenomenal Interface as an Algorithmic Macrocode: Subjective Experience and the Landauer Limit in Carrier-Free Onto-Information}; Zenodo, 2026; \href{https://doi.org/10.5281/zenodo.24807938}{DOI: 10.5281/zenodo.24807938}.
+
+\bibitem{Pankratov2026c}
+Pankratov, A. \emph{Sheaf Macrosociology: High-Level Emergent Onto-Complexes, Institutional Gluing, and Čech Cohomology in Carrier-Free Onto-Information}; Zenodo, 2026; \href{https://doi.org/10.5281/zenodo.24849504}{DOI: 10.5281/zenodo.24849504}.
+
+\bibitem{Pankratov2026d}
+Pankratov, A. \emph{The Interpretation Crisis in Quantum Mechanics as an Empirical Manifestation of Carrier-Free Onto-Information}; Zenodo, 2026; \href{https://doi.org/10.5281/zenodo.24852725}{DOI: 10.5281/zenodo.24852725}.
+
+\bibitem{Pankratov2026e}
+Pankratov, A. \emph{Topological Architecture of Mental Causation: Sheaf Theory, Étale Spaces, and Gauge Connections in Carrier-Free Onto-Information}; Zenodo, 2026; \href{https://doi.org/10.5281/zenodo.24873129}{DOI: 10.5281/zenodo.24873129}.
+
+\bibitem{Pankratov2026f}
+Pankratov, A. \emph{Topological Selection and Non-Forceful Causality: \v{C}ech Cohomology and the Minimum Description Length Variational Principle in Carrier-Free Onto-Information Theory}; GitHub Repository, 2026; \url{https://github.com/a-pankratov/carrier-free-oi-cohomology}.
+
+\end{thebibliography}
+
+\end{document}
