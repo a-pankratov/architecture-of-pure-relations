@@ -1,6 +1,6 @@
 {
   "title": "The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme",
-  "description": "A systematic and periodically updated living survey of the Carrier-Free Onto-Information (OI) research programme. Structured around a modular Hub-and-Spoke architecture, the survey synthesizes the axiomatic core (Logic Framework and Action Framework), the variational-topological formalism (S_AF functional, Čech cohomology H^1, Minimum Description Length), and domain applications across quantum foundations, philosophy of mind, non-forceful mental causation, and institutional macrosociology. Version 1.2 includes Spoke 7: reform of the Kolmogorov action functional S_K (variational decoherence without circularity).",
+  "description": "A systematic and periodically updated living survey of the Carrier-Free Onto-Information (OI) research programme. Structured around a modular Hub-and-Spoke architecture, the survey synthesizes the axiomatic core (Logic Framework and Action Framework), the variational-topological formalism (S_AF functional, Čech cohomology H^1, Minimum Description Length), and domain applications across quantum foundations, philosophy of mind, non-forceful mental causation, and institutional macrosociology.",
   "creators": [
     {
       "name": "Pankratov, Anatoly",
@@ -102,7 +102,7 @@
     "Pankratov, A. (2026g). Debating the Foundations of Carrier-Free Onto-Information: Twenty-Four Objections and Replies. Zenodo. https://doi.org/10.5281/zenodo.24989027",
     "Pankratov, A. (2026h). Бессубстратный информационный монизм: деконструкция субстанции, пучковая онтология реальности и топологическая каузальность. Zenodo. https://doi.org/10.5281/zenodo.25108226"
   ],
-  "notes": "Concept DOI: 10.5281/zenodo.24891738. This record is the living survey of the OI research programme; individual spokes are archived under separate DOIs (listed in related_identifiers). Version 1.2 adds Spoke 7 (reform of S_K; 2026e). See CHANGELOG.md in the GitHub repository for the version history.",
+  "notes": "Concept DOI: 10.5281/zenodo.24891738. This record is the living survey of the OI research programme; individual spokes are archived under separate DOIs (listed in related_identifiers). See CHANGELOG.md in the GitHub repository for the version history.",
   "communities": [],
   "grants": [],
   "subjects": []
