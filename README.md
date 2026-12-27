@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--2072--1599-green.svg)](https://orcid.org/0009-0001-2072-1599)
 [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24891738-blue.svg)](https://doi.org/10.5281/zenodo.24891738)
-[![Latest Release](https://img.shields.io/github/v/release/xapankratov/architecture-of-pure-relations?label=latest)](https://github.com/xapankratov/architecture-of-pure-relations/releases)
+[![Latest Release](https://img.shields.io/github/v/release/a-pankratov/architecture-of-pure-relations?label=latest)](https://github.com/a-pankratov/architecture-of-pure-relations/releases)
 
 ---
 
@@ -17,7 +17,7 @@ This repository hosts the LaTeX source files and compiled PDFs of the **Living S
 **Русский:**
 В репозитории размещены исходные файлы LaTeX и скомпилированные PDF-версии **живого обзора** исследовательской программы по *Теории бессубстратной онто-информации (OI)*. Построенный по модульной зонтичной архитектуре (**Hub-and-Spoke**), обзор объединяет аксиоматическое ядро (Логический Каркас и Каркас Действия), вариационно-топологический формализм (функционал $\mathcal{S}_{\mathrm{AF}}$, когомологии Чеха $\check{H}^{1}$ и принцип минимальной длины описания MDL) и предметные ветви программы в области оснований квантовой механики, философии сознания, несиловой ментальной каузальности и институциональной макросоциологии.
 
-> **Version / Версия:** see [`VERSION`](VERSION) · **Changelog / Изменения:** see [`CHANGELOG.md`](CHANGELOG.md) · **Latest release / Последний релиз:** see [Releases](https://github.com/xapankratov/architecture-of-pure-relations/releases)
+> **Version / Версия:** see [`VERSION`](VERSION) · **Changelog / Изменения:** see [`CHANGELOG.md`](CHANGELOG.md) · **Latest release / Последний релиз:** see [Releases](https://github.com/a-pankratov/architecture-of-pure-relations/releases)
 
 ---
 
