@@ -1,39 +1,42 @@
-# The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme (v1.0)
+# The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme
 
-**Архитектура чистых отношений: живой обзор исследовательской программы по теории бессубстратной онто-информации (v1.0)**
+**Архитектура чистых отношений: живой обзор исследовательской программы по теории бессубстратной онто-информации**
 
-[![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
-[![ORCID](https://shields.io)](https://orcid.org)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--2072--1599-green.svg)](https://orcid.org/0009-0001-2072-1599)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24891738-blue.svg)](https://doi.org/10.5281/zenodo.24891738)
+[![Latest Release](https://img.shields.io/github/v/release/xapankratov/architecture-of-pure-relations?label=latest)](https://github.com/xapankratov/architecture-of-pure-relations/releases)
 
 ---
 
 ## Overview / О документе
 
-**English:**  
-This repository hosts the LaTeX source files and compiled PDFs of the **Living Survey (v1.0)** for the *Carrier-Free Onto-Information (OI)* research programme. Structured around a modular **Hub-and-Spoke** architecture, the survey synthesizes the axiomatic core (Logic Framework and Action Framework), the variational--topological formalism ($\mathcal{S}_{\mathrm{AF}}$ functional, $\check{H}^1$ \v{C}ech cohomology, and Minimum Description Length), and domain applications across quantum foundations, philosophy of mind, non-forceful mental causation, and institutional macrosociology.
+**English:**
+This repository hosts the LaTeX source files and compiled PDFs of the **Living Survey** for the *Carrier-Free Onto-Information (OI)* research programme. Structured around a modular **Hub-and-Spoke** architecture, the survey synthesizes the axiomatic core (Logic Framework and Action Framework), the variational–topological formalism ($\mathcal{S}_{\mathrm{AF}}$ functional, $\check{H}^{1}$ Čech cohomology, and Minimum Description Length), and domain applications across quantum foundations, philosophy of mind, non-forceful mental causation, and institutional macrosociology.
 
-**Русский:**  
-В репозитории размещены исходные файлы LaTeX и скомпилированные PDF-версии **живого обзора (v1.0)** исследовательской программы по *Теории бессубстратной онто-информации (OI)*. Построенный по модульной зонтичной архитектуре (**Hub-and-Spoke**), обзор объединяет аксиоматическое ядро (Логический Каркас и Каркас Действия), вариационно-топологический формализм (функционал $\mathcal{S}_{\mathrm{AF}}$, когомологии Чеха $\check{H}^1$ и принцип минимальной длины описания MDL) и предметные ветви программы в области оснований квантовой механики, философии сознания, несиловой ментальной каузальности и институциональной макросоциологии.
+**Русский:**
+В репозитории размещены исходные файлы LaTeX и скомпилированные PDF-версии **живого обзора** исследовательской программы по *Теории бессубстратной онто-информации (OI)*. Построенный по модульной зонтичной архитектуре (**Hub-and-Spoke**), обзор объединяет аксиоматическое ядро (Логический Каркас и Каркас Действия), вариационно-топологический формализм (функционал $\mathcal{S}_{\mathrm{AF}}$, когомологии Чеха $\check{H}^{1}$ и принцип минимальной длины описания MDL) и предметные ветви программы в области оснований квантовой механики, философии сознания, несиловой ментальной каузальности и институциональной макросоциологии.
+
+> **Version / Версия:** see [`VERSION`](VERSION) · **Changelog / Изменения:** see [`CHANGELOG.md`](CHANGELOG.md) · **Latest release / Последний релиз:** see [Releases](https://github.com/xapankratov/architecture-of-pure-relations/releases)
 
 ---
 
 ## Repository Contents / Содержимое репозитория
 
-* `architecture-of-pure-relations.tex` / `.pdf` — Full English manuscript (v1.0)
-* `architecture-of-pure-relations-ru.tex` / `.pdf` — Полная русская версия обзора (v1.0)
-* `.zenodo.json` — Structured metadata for Zenodo archival and Concept DOI generation
-* `CITATION.cff` — Standard citation metadata
-
----
-
-## Citation / Цитирование
-
-If you refer to the overall architecture or formal synthesis of the OI research programme, please cite this living survey (using its persistent Concept DOI on Zenodo once minted) alongside the foundational manifesto:
-
-* **Foundational Core (Hub):** Pankratov, A. (2026a). *Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation*. Zenodo. DOI: `10.5281/zenodo.24793964`
-
----
-
-## License / Лицензия
-
-This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org).
+```text
+.
+├── README.md                          ← this file / этот файл
+├── VERSION                            ← current survey version, e.g. 1.2
+├── CHANGELOG.md                       ← version history / история версий
+├── CITATION.cff                       ← citation metadata (CFF 1.2.0)
+├── .zenodo.json                       ← Zenodo metadata (Concept DOI, authors, license)
+├── LICENSE                            ← CC BY 4.0
+│
+├── src/
+│   ├── architecture-of-pure-relations.tex      ← English manuscript
+│   └── architecture-of-pure-relations-ru.tex   ← Русская версия
+│
+├── build/                             ← compiled PDFs (generated by CI, not tracked)
+│
+└── .github/workflows/
+    └── build-and-release.yml          ← CI: build PDFs on tag, attach to release
