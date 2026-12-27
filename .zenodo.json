@@ -1,22 +1,109 @@
 {
-  "title": "The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme (v1.0)",
-  "upload_type": "publication",
-  "publication_type": "workingpaper",
-  "description": "Systematic and periodically updated living survey (v1.0) of the Carrier-Free Onto-Information (OI) research programme. <strong>English:</strong> This document presents a systematic, periodically updated living survey (v1.0) of the research programme on <em>Carrier-Free Onto-Information (OI)</em>. Structured within a modular Hub-and-Spoke architecture anchored in the foundational ontological manifesto (DOI: 10.5281/zenodo.24793964), the survey synthesizes the formal apparatus of sheaf theory, Čech cohomology, fibered étale spaces, and the Minimum Description Length (MDL) principle across quantum foundations, neurocognitive interfaces, and institutional macrosociology. Subsequent versions will be deposited under a single persistent Concept DOI.<br><br><strong>Русский:</strong> Настоящий документ представляет собой систематический и периодически обновляемый живой обзор (v1.0) исследовательской программы по <em>Теории бессубстратной онто-информации (OI)</em>. В рамках модульной зонтичной архитектуры (Hub-and-Spoke), опирающейся на базовый онтологический манифест (DOI: 10.5281/zenodo.24793964), обзор объединяет аппарат теории пучков, когомологий Чеха, расслоенных этальных пространств и принципа минимальной длины описания (MDL) в квантовой механике, нейрокогнитивистике и макросоциологии институтов. Последующие версии будут публиковаться под единым концептуальным идентификатором (Concept DOI).",
+  "title": "The Architecture of Pure Relations: A Living Survey of the Carrier-Free Onto-Information Research Programme",
+  "description": "A systematic and periodically updated living survey of the Carrier-Free Onto-Information (OI) research programme. Structured around a modular Hub-and-Spoke architecture, the survey synthesizes the axiomatic core (Logic Framework and Action Framework), the variational-topological formalism (S_AF functional, Čech cohomology H^1, Minimum Description Length), and domain applications across quantum foundations, philosophy of mind, non-forceful mental causation, and institutional macrosociology. Version 1.2 includes Spoke 7: reform of the Kolmogorov action functional S_K (variational decoherence without circularity).",
   "creators": [
     {
       "name": "Pankratov, Anatoly",
-      "affiliation": "Independent Researcher, Moscow, Russia",
+      "affiliation": "Independent researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Pankratov, Anatoly",
+      "type": "ContactPerson",
+      "affiliation": "Independent researcher, Moscow, Russia",
       "orcid": "0009-0001-2072-1599"
     }
   ],
   "keywords": [
     "carrier-free onto-information",
-    "ontic structural realism",
+    "onto-information",
+    "ontological structural realism",
     "sheaf theory",
-    "Cech cohomology",
-    "Minimum Description Length"
+    "Čech cohomology",
+    "minimum description length",
+    "non-forceful causality",
+    "quantum foundations",
+    "philosophy of mind",
+    "macrosociology",
+    "living survey"
   ],
-  "license": "CC-BY-4.0",
-  "language": "eng"
+  "license": "cc-by-4.0",
+  "version": "1.2",
+  "language": "eng",
+  "resource_type": {
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24793964",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24690996",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24852725",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24807938",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24873129",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24849504",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24989027",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.25108226",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24891738",
+      "relation": "isVersionOf",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "references": [
+    "Pankratov, A. (2026a). Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation. Zenodo. https://doi.org/10.5281/zenodo.24793964",
+    "Pankratov, A. (2026b). The Phenomenal Interface as an Algorithmic Macrocode: Subjective Experience and the Landauer Limit in Carrier-Free Onto-Information. Zenodo. https://doi.org/10.5281/zenodo.24807938",
+    "Pankratov, A. (2026c). Sheaf Macrosociology: High-Level Emergent Onto-Complexes, Institutional Gluing, and Čech Cohomology in Carrier-Free Onto-Information. Zenodo. https://doi.org/10.5281/zenodo.24849504",
+    "Pankratov, A. (2026d). The Interpretation Crisis in Quantum Mechanics as an Empirical Manifestation of Carrier-Free Onto-Information. Zenodo. https://doi.org/10.5281/zenodo.24852725",
+    "Pankratov, A. (2026e). Topological Architecture of Mental Causation: Sheaf Theory, Étale Spaces, and Gauge Connections in Carrier-Free Onto-Information. Zenodo. https://doi.org/10.5281/zenodo.24873129",
+    "Pankratov, A. (2026f). Topological Selection and Non-Forceful Causality: Čech Cohomology and the Minimum Description Length Variational Principle in Carrier-Free Onto-Information Theory. Zenodo. https://doi.org/10.5281/zenodo.24690996",
+    "Pankratov, A. (2026g). Debating the Foundations of Carrier-Free Onto-Information: Twenty-Four Objections and Replies. Zenodo. https://doi.org/10.5281/zenodo.24989027",
+    "Pankratov, A. (2026h). Бессубстратный информационный монизм: деконструкция субстанции, пучковая онтология реальности и топологическая каузальность. Zenodo. https://doi.org/10.5281/zenodo.25108226"
+  ],
+  "notes": "Concept DOI: 10.5281/zenodo.24891738. This record is the living survey of the OI research programme; individual spokes are archived under separate DOIs (listed in related_identifiers). Version 1.2 adds Spoke 7 (reform of S_K; 2026e). See CHANGELOG.md in the GitHub repository for the version history.",
+  "communities": [],
+  "grants": [],
+  "subjects": []
 }
